@@ -27,9 +27,8 @@ export const RESUME_DATA: ResumeData = {
       position: "이사",
       role: "PM",
       start: "2025.09",
-      end: null,
-      description:
-        "한국공항공사 계약 및 사업관리 고도화(SAP·나라장터 연동), 코웨이 자회사 E-HR 구축 및 유지보수",
+      end: "2025.12",
+      description: "한국공항공사 계약 및 사업관리 고도화(SAP·나라장터 연동)",
     },
     {
       company: "콘센트릭스",
